@@ -1,0 +1,24 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\Rasika\Desktop\ShootingGame\ShootingGame\SpaceShooter.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\Rasika\Desktop\ShootingGame\ShootingGame\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	
+Java max ver:	
+Substitute:	JAVA_HOME = 
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;F:\program\php;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\xampp;C:\Program Files\Git\cmd;C:\Users\Rasika\AppData\Local\Microsoft\WindowsApps;C:\Users\Rasika\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Rasika\AppData\Roaming\npm
+JRE paths:	;C:\Python314\Scripts\;C:\Python314\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;F:\program\php;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\xampp;C:\Program Files\Git\cmd;C:\Users\Rasika\AppData\Local\Microsoft\WindowsApps;C:\Users\Rasika\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Rasika\AppData\Roaming\npm
+Check launcher:	C:\Python314\Scripts\bin\javaw.exe (not found)
+Check launcher:	C:\Python314\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\java8path\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\bin\javaw.exe (not found)
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin\javaw.exe (OK)
+Version string: 1.021.000_007 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin\javaw.exe
+Launcher args:	-jar "C:\Users\Rasika\Desktop\ShootingGame\ShootingGame\SpaceShooter.exe"
+Args length:	73/32768 chars
+Exit code:	0
